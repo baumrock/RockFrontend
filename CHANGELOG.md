@@ -1,3 +1,10 @@
+## [5.6.4](https://github.com/baumrock/RockFrontend/compare/v5.6.3...v5.6.4) (2026-12-13)
+
+
+### Bug Fixes
+
+* camelCase ProcessWire functions (e.g. `getSignet()`) are never exposed to Latte templates ([ee8a177](https://github.com/baumrock/RockFrontend/commit/ee8a177750f1987d407ff20de577df1da858f3c6))
+
 ## [5.6.3](https://github.com/baumrock/RockFrontend/compare/v5.6.2...v5.6.3) (2026-11-20)
 
 
@@ -31,11 +38,4 @@
 ### Bug Fixes
 
 * missing forcepath param ([a0b3f36](https://github.com/baumrock/RockFrontend/commit/a0b3f36342dea31965a8141bb80c7e0bf518592a))
-
-## [5.5.0](https://github.com/baumrock/RockFrontend/compare/v5.4.0...v5.5.0) (2025-09-01)
-
-
-### Features
-
-* allow custom editpage for toolbar ([b511da2](https://github.com/baumrock/RockFrontend/commit/b511da2698bbf26fc1eb5003a95905cdb016b87c))
 
